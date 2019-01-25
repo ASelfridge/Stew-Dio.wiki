@@ -1,5 +1,5 @@
 ## Intro
-Welcome to Stew-dio! This WebVR project is being taken on by four Interactive Multimedia and Design Students with a passion for stew. This first sprint for our has really been about setting up the foundations of our project via project management. While it took a while to decide on our final concept, a stew themed cooking game aiming to educate its audience on nutrition using Canada's new food guide, we planned ahead nonetheless and took our first steps towards creating this sure-to-be fun and educational VR experience.
+Welcome to Stew-dio! This WebVR project is being taken on by four Interactive Multimedia and Design Students with a passion for stew. This first sprint for us has really been about setting up the foundations of our project via project management. While it took a while to decide on our final concept, a stew themed cooking game aiming to educate its audience on nutrition using Canada's new food guide, we planned ahead nonetheless and took our first steps towards creating this sure-to-be fun and educational VR experience.
 
 ![Stew](https://food-images.files.bbci.co.uk/food/recipes/moroccanfishstew_84341_16x9.jpg)
 
