@@ -1,9 +1,7 @@
-# Heather's Blog Post - Sprint 1 
-
 ## Intro
 Welcome to Stew-dio! This WebVR project is being taken on by four Interactive Multimedia and Design Students with a passion for stew. This first sprint for our has really been about setting up the foundations of our project via project management. While it took a while to decide on our final concept, a stew themed cooking game aiming to educate its audience on nutrition using Canada's new food guide, we planned ahead nonetheless and took our first steps towards creating this sure-to-be fun and educational VR experience.
 
-![Stew](https://drive.google.com/file/d/1lw4smvQBvoW2vaVDlEF_dy9519ZupkVt/view?usp=sharing)
+![Stew](https://food-images.files.bbci.co.uk/food/recipes/moroccanfishstew_84341_16x9.jpg)
 
 ## Current Progress
 To begin, Stew-dio has completed a large portion of its research phase. From learning A-Frame, the language of choice for creating this project in an accessible platform, to browsing for inspiration and effective features, stress testing a basic environment, and exploring artistic styles, we’ve put in a lot of thought into how we want to create this experience. We’ve also laid a solid groundwork for our project to take off from; all of our productivity tools, our repository, development timeline, and our methods of communication are ready to go and each member has a common understanding of what we envision the final product to be. 
