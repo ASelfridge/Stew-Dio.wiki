@@ -7,7 +7,7 @@
 
 [Matt's Dev Blog - Sprint 2](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-2-9f21bb820ea1) 
 
-
+[Heather's Dev Blog - Sprint 2](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog---Sprint-2)
 
 ### Sprint 1
 [Andrew's Dev Blog - Sprint 1](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog-Sprint-1)
