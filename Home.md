@@ -3,6 +3,8 @@
 ### Sprint 3
 [Andrew's Dev Blog - Sprint 3](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog---Sprint-3)
 
+[Quinn's Dev Blog - Sprint 3](https://medium.com/@qhenschel/a-frame-webvr-virtual-reality-application-stew-it-dev-blog-03-fcd253ae8790)
+
 [Heather's Dev Blog - Sprint 3](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog---Sprint-3)
 
 [Matt's Dev Blog - Sprint 3](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-3-f3a4fe859951)
