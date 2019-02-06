@@ -1,5 +1,9 @@
 ## # Welcome to the Stew-Dio wiki!
 
+### Sprint 3
+
+[Heather's Dev Blog - Sprint 3](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog---Sprint-2)
+
 ### Sprint 2
 [Andrew's Dev Blog - Sprint 2](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog---Sprint-2)
 
