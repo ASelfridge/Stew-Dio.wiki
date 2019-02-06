@@ -1,20 +1,25 @@
-![Stew](https://food-images.files.bbci.co.uk/food/recipes/moroccanfishstew_84341_16x9.jpg)
-
 ## Current Progress
-To begin, Stew-dio has completed a large portion of its research phase. From learning A-Frame, the language of choice for creating this project in an accessible platform, to browsing for inspiration and effective features, stress testing a basic environment, and exploring artistic styles, we’ve put in a lot of thought into how we want to create this experience. We’ve also laid a solid groundwork for our project to take off from; all of our productivity tools, our repository, development timeline, and our methods of communication are ready to go and each member has a common understanding of what we envision the final product to be. 
+Stew It has officially made the jump into virtual land! This past week the team has focused on bringing together the first half of our alpha presentation product. In order to have a working prototype by next week, we begun assembling the scene with mid-level models to determine our placement and size of major objects. Basic logic has also been implemented to perform such tasks as device detection for supporting multiple devices, input detection, movement controls, and a simple click interaction. Now that we have the generic functionality squared away, we plan to begin gearing the code towards Stew It's specific needs and style. 
+
+![Staging Env](https://github.com/ASelfridge/Stew-Dio/blob/master/blogAssets/stagingEnvironment.jpeg)
 
 ## Challenges
-One challenge we faced as a group was deciding on the project’s overall concept. We had a few ideas bouncing around and it took a while to land on something we could all agree upon that was achievable within this course. We didn’t waste any time though, we went ahead and began planning for this project anyways by figuring out the requirements for a basic VR project with the interactions and features we believed we wanted to incorporate into our potential project. Due to this, we had to retroactively adjust our timeline and tasks slightly to reflect our final decision, meaning a bit of extra work for the team.
+A challenge this week for me personally was wrapping my head around WebVR. I was tasked with implementing device detection and mobile movement controls and when I sat down to begin, I had a tough time figuring out where to start. I ended up looking through a few examples of existing VR projects and even participated in A-Frame's online tutorial using Glitch to get some practice manipulating A-Frame projects. After a few hours I felt more comfortable and dove into Stew It's own code.  It was a learning curve that I'm still getting over but I'm excited to keep going. 
+
+![mobileControls_code](https://github.com/ASelfridge/Stew-Dio/blob/master/blogAssets/Screen%20Shot%202019-02-05%20at%2011.39.31%20PM.png)
 
 ## Successes
-I believe we had great success in our project management. All went smoothly and we managed to create a high level development plan, outline our project proposal, and complete a full sprint. Another success for me personally was figuring out the group dynamic. While I have known the rest of the team for a few years, this is my first time working with them and it's always a little bumpy sorting out who fits into which role at first.
+I was able to get each of my tasks completed and functioning well. I believe I made great progress in terms of understanding A-Frame, how it connects with JavaScript, and manipulating the entity-component system. The group also successfully delivered our project proposal document. 
 
 ## Time Spent
-I had an estimated 4 hours planned for this sprint and ended up spending exactly 4 hours on it.
+I had an estimated 8.5 hours planned for this sprint and ended up spending 10 hours on it.
 
-* 1 hour for the rough draft of our design document
-* 1 hour to breakdown the project backlog with the team
-* 2 hours researching user device detection methods
+* 1 hour for device detection implementation
+* 2.5 hours for mobile control implementation
+* 0.5 hours to write my bio
+* 0.5 hours to discuss the level map
+* 0.5 hours to discuss colour and branding
+* 5 hours to finalize the design document
 
 ## What’s Next
-Next up for Stew-dio is a lot of conceptualization and design. We have our concept down, but time to iron out the details and bring it all together for the project proposal document.
+Next up Stew-Dio will be focusing on finishing a prototype for the alpha presentation next week. Tasks include creating a website/landing page to host the A-Frame project, Oculus Go movement control implementation, and adding sound and visual alerts as well as polishing to the VR project. 
