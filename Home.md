@@ -4,6 +4,8 @@
 
 [Heather's Dev Blog - Sprint 3](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog---Sprint-3)
 
+[Matt's Dev Blog - Sprint 3](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-3-f3a4fe859951)
+
 ### Sprint 2
 [Andrew's Dev Blog - Sprint 2](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog---Sprint-2)
 
