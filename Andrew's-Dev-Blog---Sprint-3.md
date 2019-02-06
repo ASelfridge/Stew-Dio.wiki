@@ -9,10 +9,10 @@ In order to plan this sprint, we sat down as a group and thought hard about what
 **Basic cooking pot mesh with scale reference**
 
 # Successes
-I feel as though our initial design of the virtual space was well planned out and makes logical sense now that we can see a rough 3D representation of the environment. Having an immersive and cohesive space for the user to interact with is a key part of an enjoyable experience and I'm glad to see that we are on the right track. Seeing how much progress we made during this sprint gives me confidence that we will achieve the desired functionality for the alpha presentation.
+I feel as though our initial design of the virtual space was well planned out and makes logical sense now that we can see a rough 3D representation of the environment. Having an immersive and cohesive space for the user to interact with is a key part of an enjoyable experience and I'm glad to see that we are on the right track. Visualizing how much progress we made during this sprint gives me confidence that we will achieve the desired functionality for the alpha presentation.
 
 # Challenges
-When beginning the process of collaborative 3D modelling, it proved to be quite the task to figure out how to use version control with a software like Maya. Even with the utilization of branches, I am still a bit weary of having one single Maya reference file for the staging scene - only time will tell! It was also a bit of a challenge trying to figure out where to begin when implementing object interaction. Breaking it down into smaller chunks, starting from the most simple interaction was extremely helpful in moving forwards during this task.
+When beginning the process of collaborative 3D modelling, it proved to be quite the task to figure out how to use version control with a software like Maya. Even with the utilization of branches, I am still a bit weary of having one single Maya reference file for the staging scene - only time will tell! It was also a bit of a challenge trying to figure out where to begin when implementing object interaction. Breaking it down into smaller chunks, starting from the most simple interaction was extremely helpful in moving forwards during the completion of this task.
 
 # Hours Spent
 I am grateful that I got to diversify this week, working both with A-Frame and Maya:
@@ -22,4 +22,4 @@ I am grateful that I got to diversify this week, working both with A-Frame and M
 * (2hrs) Integrating object interaction within A-Frame
 
 # Moving Forward
-During the next sprint, we will undoubtedly be working hard in order to get everything together for the alpha presentation. This will include more logic implementation, as well as some branding essentials and other packaging to help with showcasing our product.
+During the next sprint, we will undoubtedly be working hard in order to get everything together for the alpha presentation. This will include more logic implementation, as well as some branding essentials and other packaging materials to help with showcasing our product.
