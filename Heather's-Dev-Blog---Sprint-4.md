@@ -9,7 +9,7 @@ Stew It has begun to take proper shape this week as our alpha environment is rea
 Challenges this week were time, and access to equipment. Other projects had to be tackled this week which left little time to complete my tasks, and on top of this I only had access to test with the Oculus Go during class hours which made debugging stressful under such a hard time limit. Another challenge was creating functionality for the Oculus Go which isn't supported in the current version of A-Frame. With consultation from my prof and TA, I was able to come up with some solutions to this issue thankfully. 
 
 ## Successes
-Despite some technical difficulties, primarily that the current version of A-Frame doesn't yet support Oculus Go, I was able to write the functionality to recognize when an Oculus Go is connected and create a controller with teleportation using raycasting enabled. This was actually really fun to create and debug and I look forward to working with it more and hopefully expanding the functionality throughout this project. 
+Despite some technical difficulties, primarily that the current version of A-Frame doesn't yet support Oculus Go, I was able to write the functionality to recognize when an Oculus Go is connected and create a controller with teleportation using raycasting enabled. This was actually really fun to create and debug and I look forward to working with it more and hopefully expanding the functionality throughout this project. Another successful area was adding in music and ambient sounds, it went very smoothly and the team enjoys the ambience a lot. 
 
 ## Time Spent
 I had an estimated 4 hours planned for this sprint and ended up spending 8 hours on it.The Oculus Go debugging took me a while to figure out. 
