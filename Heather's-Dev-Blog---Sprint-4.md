@@ -1,7 +1,7 @@
 ## Current Progress
 Stew It has begun to take proper shape this week as our alpha environment is ready, and movement and interactions across our supported devices is now possible. This week has been a push to get everything ready for the alpha presentation where we will demo the current state of the project and present our progress thus far. We have merged almost all functionalities into master at this point and it's an exciting time for the team where we can begin to develop our project quickly and effectively through the use of visual, immediate feedback. Stew It's home has also received an update this week. Our website for hosting the project began development and we are hoping to have it ready to present our project with. 
 
-![Staging Env](https://github.com/ASelfridge/Stew-Dio/blob/master/blogAssets/stagingEnvironment.jpeg)
+![Online](https://i.gyazo.com/b5119fbfaf29067a3bc4920ebc6655a8.png)
 
 ## Challenges
 Challenges this week were time, and access to equipment. Other projects had to be tackled this week which left little time to complete my tasks, and on top of this I only had access to test with the Oculus Go during class hours which made debugging stressful under such a hard time limit. Another challenge was creating functionality for the Oculus Go which isn't supported in the current version of A-Frame. With consultation from my prof and TA, I was able to come up with some solutions to this issue thankfully. 
@@ -16,3 +16,4 @@ I had an estimated 4 hours planned for this sprint and ended up spending 8 hours
 * 2 hours Atmospheric sounds
 
 ## What’s Next
+During our next sprint we will be actually presenting our alpha project to the class which will be our primary focus in the first few days. After that, we will be switching gears to developing content for our game. We plan to research and create the actual recipes as well as the logic behind completing a recipe in the game (ie. are all ingredients added and correct?). This will feed into our "finalized asset list" task, which will allow us to begin working on final models and textures. Alongside this we will further develop the website to house Stew It, implement physics, and get customer interaction working on a basic level. 
