@@ -1,6 +1,8 @@
 ## # Welcome to the Stew-Dio wiki!
 
 ### Sprint 5
+[Andrew's Dev Blog - Sprint 5](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog-Sprint-5)
+
 [Matt's Dev Blog - Sprint 5](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-5-6a5833f662b5)
 
 ### Sprint 4
