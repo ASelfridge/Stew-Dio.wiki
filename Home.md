@@ -2,14 +2,14 @@
 
 ### Sprint 6
 
-[Heather's Dev Blog - Sprint 6](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog---Sprint-6)
+[Heather's Dev Blog - Sprint 6](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog-Sprint-6)
 
 ### Sprint 5
 [Andrew's Dev Blog - Sprint 5](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog-Sprint-5)
 
 [Matt's Dev Blog - Sprint 5](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-5-6a5833f662b5)
 
-[Heather's Dev Blog - Sprint 5](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog---Sprint-5)
+[Heather's Dev Blog - Sprint 5](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog-Sprint-5)
 
 ### Sprint 4
 [Andrew's Dev Blog - Sprint 4](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog-Sprint-4)
