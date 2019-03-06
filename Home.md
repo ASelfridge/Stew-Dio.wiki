@@ -1,6 +1,7 @@
 ## # Welcome to the Stew-Dio wiki!
 
 ### Sprint 6
+[Matt's Dev Blog - Sprint 6](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-6-ece3e0adc88b)
 
 [Heather's Dev Blog - Sprint 6](https://github.com/ASelfridge/Stew-Dio/wiki/Heather's-Dev-Blog-Sprint-6)
 
