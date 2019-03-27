@@ -1,4 +1,8 @@
-## # Welcome to the Stew-Dio wiki!
+## # Welcome to the Stew-It wiki!
+### Sprint 9
+
+[Matt's Dev Blog - Sprint 9](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-9-91bb314196cf)
+
 ### Sprint 8
 
 [Matt's Dev Blog - Sprint 8](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-8-406ddae2cb7d)
