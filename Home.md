@@ -1,5 +1,6 @@
 ## # Welcome to the Stew-It wiki!
 ### Sprint 9
+[Andrew's Dev Blog - Sprint 9](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog-Sprint-9)
 
 [Matt's Dev Blog - Sprint 9](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-9-91bb314196cf)
 
