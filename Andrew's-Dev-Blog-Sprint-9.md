@@ -1,3 +1,5 @@
+![](https://github.com/ASelfridge/Stew-Dio/blob/master/blogAssets/NewPlaceholders.PNG?raw=true)
+**New placeholder system**
 # Tweaking
 Now that we have a pretty sturdy product, we began working towards polishing existing systems and adding extra details to the gameplay and environment. Big strides are being made and it's exciting to see Stew It coming up on the finish line.
 
