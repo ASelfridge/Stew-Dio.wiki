@@ -1,3 +1,4 @@
+![](https://github.com/ASelfridge/Stew-Dio/blob/master/blogAssets/StewDio-BetaEnvironment.PNG?raw=true)
 # Beta Presentation
 Given that the beta demonstration took place halfway through the sprint, there was a heavy emphasis on getting the game into a state that showed off the polish of our game system and environment. This meant that we had to do a bit of cramming in order to create a few last minute features and combine them all into a single product - not such an easy task as it turns out.
 
