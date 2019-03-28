@@ -5,6 +5,8 @@ Given that the beta demonstration took place halfway through the sprint, there w
 # Progress
 Throughout the sprint, we made finishing touches to interaction while using the Oculus Go, created gesture controls for cutting ingredients, finished implementing the recipe system, created more models and texutres, and then brought it all together so that everything was networked.
 
+![Cutting ingredients](https://github.com/ASelfridge/Stew-Dio/blob/master/blogAssets/IngredientChopping.PNG?raw=true)
+
 # Successes
 Although it was a cram, I'm very pleased with the functionality and aesthetic that we were be able to achieve for the beta demonstration. Implementing feature; such as, gesture controls and networking, I feel elevated our product by a significant amount.
 
