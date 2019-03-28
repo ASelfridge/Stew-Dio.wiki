@@ -5,6 +5,8 @@
 
 ### Sprint 8
 
+[Andrew's Dev Blog - Sprint 8](https://github.com/ASelfridge/Stew-Dio/wiki/Andrew's-Dev-Blog-Sprint-8)
+
 [Matt's Dev Blog - Sprint 8](https://medium.com/@MattJBell97/stew-it-development-blog-milestone-8-406ddae2cb7d)
 
 ### Sprint 7
